@@ -1,0 +1,98 @@
+.company-page {
+  min-height: 100vh;
+  background-color: #0b0b0b; /* dark background */
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* HEADER (consistent with App header) */
+.header {
+  background-color: #003366; /* Hercules Blue */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.logo-icon {
+  margin-right: 10px;
+  color: #39ff14; /* Luminous Green */
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #00bfff; /* Pegasus Blue */
+}
+
+/* COMPANY CARDS SECTION */
+.company-card-section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.company-card-section h1 {
+  color: #00bfff;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.company-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.company-card {
+  background-color: #1a1a1a;
+  border: 2px solid #39ff14; /* Luminous Green */
+  border-radius: 20px;
+  padding: 25px;
+  width: 280px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.company-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(57, 255, 20, 0.3);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card-icon {
+  color: #00bfff; /* Pegasus Blue */
+  margin-right: 10px;
+  font-size: 1.5rem;
+}
+
+.company-card p {
+  margin: 8px 0;
+  color: #d9d9d9;
+  font-size: 0.95rem;
+}
+
+.company-card p svg {
+  color: #00bfff;
+  margin-right: 6px;
+}
